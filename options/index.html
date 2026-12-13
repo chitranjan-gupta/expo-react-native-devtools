@@ -17,9 +17,28 @@ html, body{
 .iframehidden{
 	display: none;
 }
+.empty-state{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	height: 100%;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	color: #333;
+	text-align: center;
+	padding: 24px;
+	box-sizing: border-box;
+}
+.empty-state.hidden{
+	display: none;
+}
 </style>
 </head>
 <body>
+<div id="emptyState" class="empty-state hidden">
+	<h2>No Connected Devices Found</h2>
+	<p>The <code>/json/list</code> response is empty. Please connect an Android or iOS device/emulator to your Expo server and reload this page.</p>
+</div>
 <iframe
   id="inlineFrameExample"
   title="Inline Frame Example"

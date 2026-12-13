@@ -25,6 +25,11 @@ document.addEventListener('DOMContentLoaded', async function(){
 				iframeE.src = newUrl;				
 			}
 			//const decodedfrontendUrl = decodeURIComponent(encodedfrontendUrl);
+		} else {
+			const emptyState = document.getElementById('emptyState');
+			if (emptyState) {
+				emptyState.classList.remove('hidden');
+			}
 		}
 	}
 })
