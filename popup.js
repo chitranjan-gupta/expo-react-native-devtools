@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', function(){
 	const open_incognito = document.getElementById('open_incognito');
 	const url = document.getElementById('url');
 	btn.addEventListener('click', async function() {
-		let value = url.value;
+		let value = url.value.trim();
 		if(value.indexOf('?url=') !== -1){
 			value = getParameterValue(value, 'url');
 		}

@@ -12,7 +12,7 @@
 npx expo start --tunnel --go
 ```
 
-3. Copy the tunnel url and paste in extension
+3. Copy the local (`http://localhost:8081`) or tunnel (`exp.direct` / `ngrok`) URL and paste it in the extension
 
 > It does not work for firefox
 
